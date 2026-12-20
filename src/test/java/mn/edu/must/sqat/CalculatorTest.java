@@ -70,4 +70,9 @@ class CalculatorTest {
         assertThrows(IllegalArgumentException.class,
                 () -> calc.divide(10, 0));
     }
+        @Test
+    @DisplayName("divide: сөрөг хуваагч")
+    void divideNegativeDivisor() {
+        assertEquals(-3, calc.divide(7, -2));
+    }
 }
