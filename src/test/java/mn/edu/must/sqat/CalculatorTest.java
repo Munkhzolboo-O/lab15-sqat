@@ -80,4 +80,21 @@ class CalculatorTest {
     void divideNegativeDivisor() {
         assertEquals(-3, calc.divide(7, -2));
     }
+        @Test
+    @DisplayName("percentOf: энгийн тохиолдол")
+    void percentBasic() {
+        assertEquals(25.0, calc.percentOf(1, 4), 0.001);
+    }
+
+    @Test
+    @DisplayName("percentOf: бутархай үр дүн")
+    void percentFraction() {
+        assertEquals(33.333, calc.percentOf(1, 3), 0.001);
+    }
+
+    @Test
+    @DisplayName("percentOf: тэг хуваагч")
+    void percentZeroDivisor() {
+        assertEquals(0.0, calc.percentOf(10, 0), 0.001);
+    }
 }
